@@ -9,3 +9,4 @@ Learning Git, GitHub, and Termux workflows on Android.
 - Small scripts
 
 Built entirely on Android using Termux.
+- Practicing clone, pull, push
